@@ -121,4 +121,4 @@ problem.
 - [Insurance Act 2015, section 3](https://www.legislation.gov.uk/ukpga/2015/4/section/3), on the
   duty of fair presentation
 
-Built with AI help: Claude wrote most of the code.
+Built with AI help.
